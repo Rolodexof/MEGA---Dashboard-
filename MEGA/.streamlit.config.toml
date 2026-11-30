@@ -1,0 +1,8 @@
+[theme]
+base = "light"
+primaryColor = "#5400EA"            # violet des liens et boutons du site
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F4F7" # gris du bandeau et des encadrés du site
+textColor = "#111111"
+borderColor = "#5DBB46"             # vert du domaine « Revenu » : cadres comme les tuiles du site
+baseRadius = "none"                 # coins carrés, comme les tuiles du site
