@@ -1,0 +1,6 @@
+id,indicateur,annee,hommes,femmes,tableau
+etp,Salaire annuel en équivalent temps plein,2022,75847,72470,Salaire annuel moyen par temps de travail
+effectif,Salaire annuel effectif,2022,64395,54903,Salaire annuel moyen par temps de travail
+primes,Bonus annuels moyens par salarié,2022,12668,9380,Salaire annuel moyen par indicateur sur la structure des salaires
+directeurs,Directeurs cadres de direction et gérants,2022,173759,124897,Salaire annuel moyen par profession
+directeurs_2010,Directeurs cadres de direction et gérants,2010,134865,92561,Salaire annuel moyen par profession
